@@ -47,12 +47,14 @@ Requires the dm3-controller API that reports `safety_limit_percent`
 
 ## Install
 
-No npm release; install the packed tarball from the Homebridge terminal:
+No npm release. From the Homebridge terminal, install a pinned commit from GitHub:
 
 ```bash
-npm pack                       # on a dev machine -> homebridge-dm3-volume-0.1.0.tgz
-cd /volume1/homebridge && npm install ./homebridge-dm3-volume-0.1.0.tgz
+cd /volume1/homebridge   # your Homebridge storage dir
+npm install --save --omit=dev https://github.com/chronarion/homebridge-dm3-volume/archive/<commit>.tar.gz
 ```
+
+Then add the platform config above and restart Homebridge.
 
 ## Test
 
