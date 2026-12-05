@@ -1,0 +1,50 @@
+{
+  "pluginAlias": "DM3Volume",
+  "pluginType": "platform",
+  "singular": true,
+  "headerDisplay": "Shows the DM3 stereo fader as a HomeKit fan through the dm3-controller volume API. Fan on/off = unmute/mute; fan speed 0-100% = the controller's safe range (up to its safety limit).",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "title": "Accessory name",
+        "type": "string",
+        "default": "Volume",
+        "required": true
+      },
+      "host": {
+        "title": "dm3-controller address",
+        "type": "string",
+        "placeholder": "192.168.1.50",
+        "required": true
+      },
+      "port": {
+        "title": "Volume API port",
+        "type": "integer",
+        "default": 8787,
+        "minimum": 1,
+        "maximum": 65535
+      },
+      "pollInterval": {
+        "title": "Poll interval (seconds)",
+        "type": "integer",
+        "default": 5,
+        "minimum": 1,
+        "maximum": 300
+      },
+      "maxPercent": {
+        "title": "Lower the top of the fan range (controller %)",
+        "description": "Optional. Fan 100% maps to the controller's safety limit; set this to cap it lower. It can never raise the cap above the safety limit.",
+        "type": "number",
+        "minimum": 1,
+        "maximum": 100
+      },
+      "readOnly": {
+        "title": "Read-only",
+        "description": "Mirror the volume in HomeKit but ignore changes made from HomeKit.",
+        "type": "boolean",
+        "default": false
+      }
+    }
+  }
+}

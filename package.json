@@ -1,0 +1,32 @@
+{
+  "name": "homebridge-dm3-volume",
+  "displayName": "DM3 Volume",
+  "version": "0.1.0",
+  "description": "Exposes the DM3 mixer's stereo fader as a HomeKit fan, via the dm3-controller volume API. The fan's 0-100% covers the controller's safe range only.",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "keywords": [
+    "homebridge-plugin",
+    "yamaha",
+    "dm3",
+    "volume"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chronarion/homebridge-dm3-volume.git"
+  },
+  "engines": {
+    "node": "^20 || ^22 || ^24",
+    "homebridge": "^1.8.0 || ^2.0.0"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "config.schema.json",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
